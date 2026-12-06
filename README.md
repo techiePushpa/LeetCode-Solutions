@@ -58,4 +58,16 @@ My LeetCode problem-solving journey using Java, Python and SQL
 |  |
 | ------- |
 | [0136-single-number](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0136-single-number) |
+## Stack
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0232-implement-queue-using-stacks) |
+## Design
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0232-implement-queue-using-stacks) |
+## Queue
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
