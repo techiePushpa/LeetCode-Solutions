@@ -11,6 +11,7 @@ My LeetCode problem-solving journey using Java, Python and SQL
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0088-merge-sorted-array](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [2965-find-missing-and-repeated-values](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/2965-find-missing-and-repeated-values) |
 ## Binary Search
@@ -30,6 +31,7 @@ My LeetCode problem-solving journey using Java, Python and SQL
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0169-majority-element) |
 ## Counting
 |  |
@@ -47,4 +49,8 @@ My LeetCode problem-solving journey using Java, Python and SQL
 |  |
 | ------- |
 | [2965-find-missing-and-repeated-values](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/2965-find-missing-and-repeated-values) |
+## Two Pointers
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 <!---LeetCode Topics End-->
