@@ -12,6 +12,7 @@ My LeetCode problem-solving journey using Java, Python and SQL
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0169-majority-element](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0169-majority-element) |
+| [2965-find-missing-and-repeated-values](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/2965-find-missing-and-repeated-values) |
 ## Binary Search
 |  |
 | ------- |
@@ -25,6 +26,7 @@ My LeetCode problem-solving journey using Java, Python and SQL
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0169-majority-element) |
+| [2965-find-missing-and-repeated-values](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/2965-find-missing-and-repeated-values) |
 ## Sorting
 |  |
 | ------- |
@@ -37,4 +39,12 @@ My LeetCode problem-solving journey using Java, Python and SQL
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0169-majority-element) |
+## Math
+|  |
+| ------- |
+| [2965-find-missing-and-repeated-values](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/2965-find-missing-and-repeated-values) |
+## Matrix
+|  |
+| ------- |
+| [2965-find-missing-and-repeated-values](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/2965-find-missing-and-repeated-values) |
 <!---LeetCode Topics End-->
