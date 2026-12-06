@@ -11,6 +11,7 @@ My LeetCode problem-solving journey using Java, Python and SQL
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0169-majority-element](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0169-majority-element) |
 ## Binary Search
 |  |
 | ------- |
@@ -19,4 +20,21 @@ My LeetCode problem-solving journey using Java, Python and SQL
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0169-majority-element](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0169-majority-element) |
+## Hash Table
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
