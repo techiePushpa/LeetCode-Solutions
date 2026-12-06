@@ -14,6 +14,7 @@ My LeetCode problem-solving journey using Java, Python and SQL
 | [0088-merge-sorted-array](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0169-majority-element) |
+| [0496-next-greater-element-i](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [2965-find-missing-and-repeated-values](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/2965-find-missing-and-repeated-values) |
 ## Binary Search
 |  |
@@ -28,6 +29,7 @@ My LeetCode problem-solving journey using Java, Python and SQL
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0169-majority-element) |
+| [0496-next-greater-element-i](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [2965-find-missing-and-repeated-values](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/2965-find-missing-and-repeated-values) |
 ## Sorting
 |  |
@@ -62,6 +64,7 @@ My LeetCode problem-solving journey using Java, Python and SQL
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0232-implement-queue-using-stacks) |
+| [0496-next-greater-element-i](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 ## Design
 |  |
 | ------- |
@@ -70,4 +73,8 @@ My LeetCode problem-solving journey using Java, Python and SQL
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0232-implement-queue-using-stacks) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
