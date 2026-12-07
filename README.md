@@ -63,6 +63,7 @@ My LeetCode problem-solving journey using Java, Python and SQL
 ## Stack
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0232-implement-queue-using-stacks](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0232-implement-queue-using-stacks) |
 | [0496-next-greater-element-i](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 ## Design
@@ -77,4 +78,16 @@ My LeetCode problem-solving journey using Java, Python and SQL
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
+## Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
+## Depth-First Search
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/techiePushpa/LeetCode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
 <!---LeetCode Topics End-->
